@@ -1,0 +1,24 @@
+# CMake build directories
+build/
+build-linux/
+cmake-build-*/
+
+# Compiled outputs
+*.exe
+*.dll
+*.so
+*.a
+*.o
+*.obj
+
+# Editors
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+**/__MACOSX/
+
+# Tiled local session state
+*.tiled-session
