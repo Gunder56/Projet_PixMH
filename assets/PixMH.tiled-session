@@ -1,0 +1,74 @@
+{
+    "activeFile": "maps/mapOne.tmx",
+    "automapping.whileDrawing": false,
+    "expandedProjectPaths": [
+        "fonts",
+        "maps",
+        ".",
+        "maps/rules"
+    ],
+    "file.lastUsedOpenFilter": "Tous les Fichiers (*)",
+    "fileStates": {
+        "fonts/fond.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "fonts/tf_jungle_tileset.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 2
+        },
+        "maps/mapOne.tmx": {
+            "scale": 1,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 320,
+                "y": 239.5
+            }
+        },
+        "maps/mapTest1.tmx": {
+            "scale": 2.01,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 269.15422885572144,
+                "y": 159.95024875621894
+            }
+        },
+        "maps/rules/arbres_regles.tmx": {
+            "scale": 1.6862499999999998,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 320.2372127501854,
+                "y": 239.88139362490736
+            }
+        }
+    },
+    "last.imagePath": "C:/Users/ipson/Documents/Projet_PixMH/assets/textures/Terrain/tf_jungle",
+    "map.height": 30,
+    "map.lastUsedFormat": "tmx",
+    "map.renderOrder": "3",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 40,
+    "openFiles": [
+        "fonts/tf_jungle_tileset.tsx",
+        "maps/mapTest1.tmx",
+        "maps/mapOne.tmx",
+        "maps/rules/arbres_regles.tmx"
+    ],
+    "project": "PixMH.tiled-project",
+    "recentFiles": [
+        "fonts/tf_jungle_tileset.tsx",
+        "maps/mapTest1.tmx",
+        "maps/rules/arbres_regles.tmx",
+        "maps/mapOne.tmx",
+        "fonts/fond.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 0
+}
